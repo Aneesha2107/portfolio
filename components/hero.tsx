@@ -14,8 +14,8 @@ export function Hero() {
         <div className="grid items-center gap-8 md:gap-12 md:grid-cols-2">
           <div className="space-y-4 md:space-y-6 animate-slide-in-left">
             <div className="space-y-3 md:space-y-4">
-              <h1 className="text-balance text-3xl md:text-5xl lg:text-6xl font-bold leading-tight text-foreground">
-                Hello, I'm <span className="text-primary">Kuromi</span>
+              <h1 className="text-balance text-3xl md:text-5xl lg:text-6xl font-bold leading-tight text-white">
+                Hello, I'm <span className="text-white">Kuromi</span>
               </h1>
               <p className="text-balance text-base md:text-lg lg:text-xl leading-relaxed text-foreground/70">
                 A creative developer blending mischievous design with cutting-edge technology. I craft digital
@@ -61,10 +61,10 @@ export function Hero() {
                 className={`animate-glow-pulse relative h-full w-full transition-all duration-300 ${isHovered ? "scale-110 animate-none" : ""}`}
               >
                 <Image
-                  src="/kuromi-hero.jpg"
+                  src="https://media.discordapp.net/attachments/1375952821140193352/1437866303930236978/b1947450a6a5f8eacdd349f0c99b2698.jpg?ex=6914ccd9&is=69137b59&hm=65b3ec773b1f47e124acee90830feea10fb0c9f5d7d89c16259d980f00a2b48a&=&format=webp&width=919&height=910"
                   alt="Kuromi character illustration"
                   fill
-                  className={`object-contain transition-all duration-300 ${isHovered ? "rotate-6 drop-shadow-2xl" : "animate-float"}`}
+                  className={`object-contain transition-all duration-300 ${isHovered ? "rotate-8 drop-shadow-2xl" : "animate-float"}`}
                   priority
                 />
               </div>

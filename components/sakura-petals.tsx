@@ -62,7 +62,7 @@ export function SakuraPetals() {
     const animate = () => {
       petals.forEach((petal) => {
         // Gravity effect
-        petal.vy += 0.001
+        petal.vy += 0.00001
 
         // Wind effect (gentle side-to-side)
         petal.vx += (Math.random() - 0.5) * 0.2
